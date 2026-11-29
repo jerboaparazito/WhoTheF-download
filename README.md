@@ -1,5 +1,7 @@
 # Who The F***?!
 
+![Who The F***?!](intro.png)
+
 **[Skini igru (Windows)](https://github.com/jerboaparazito/WhoTheF-download/releases/latest/download/WhoTheF-win64.zip)**
 
 **Kako se igra:**
