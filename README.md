@@ -33,6 +33,8 @@ You sit at a table in a smoky New York library bar. Every player secretly picks 
 4. Everyone else types the code and clicks **Join**.
 5. Pick your characters and the host clicks **Start**.
 
+> **Updates install themselves** (from v2 on): when a new version is out, the game offers it on start. Press *Update now* and it restarts on the new version.
+
 > Voice chat is not built in. Hop on Discord while you play.
 
 ## FAQ
