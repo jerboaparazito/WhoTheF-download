@@ -6,7 +6,7 @@
 
 **A party game for 2–10 friends: everyone knows who you are, except you.**
 
-<a href="https://github.com/jerboaparazito/WhoTheF-download/releases/latest/download/WhoTheF-win64.zip"><img src="https://img.shields.io/badge/DOWNLOAD%20FOR%20WINDOWS-ff5a1f?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows" height="48"></a>
+<a href="https://github.com/jerboaparazito/WhoTheF-download/releases/latest/download/Who-The-F-Setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD%20FOR%20WINDOWS-ff5a1f?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows" height="48"></a>
 
 <img src="https://img.shields.io/github/v/release/jerboaparazito/WhoTheF-download?style=flat-square&color=ff2a9e&label=version"> <img src="https://img.shields.io/github/downloads/jerboaparazito/WhoTheF-download/total?style=flat-square&color=38b8ff&label=downloads"> <img src="https://img.shields.io/badge/players-2--10-ff5a1f?style=flat-square"> <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-555?style=flat-square">
 
@@ -27,13 +27,13 @@ You sit at a table in a smoky New York library bar. Every player secretly picks 
 
 ## Quick start
 
-1. **[Download the zip](https://github.com/jerboaparazito/WhoTheF-download/releases/latest/download/WhoTheF-win64.zip)** and extract it anywhere.
-2. Run **`WhoTheF.exe`**.
-3. One player clicks **Host a game** and shares the room code.
+1. **[Download Who-The-F-Setup.exe](https://github.com/jerboaparazito/WhoTheF-download/releases/latest/download/Who-The-F-Setup.exe)**, double-click it and press **Install**.
+2. Start the game from the **Who The F** shortcut on your Desktop.
+3. One player clicks **Host a game** and shares the room code. Anyone can host, nothing to install.
 4. Everyone else types the code and clicks **Join**.
 5. Pick your characters and the host clicks **Start**.
 
-> **Updates install themselves** (from v2 on): when a new version is out, the game offers it on start. Press *Update now* and it restarts on the new version.
+> **Updates install themselves.** The game downloads new versions quietly in the background and installs them when you close it.
 
 > Voice chat is not built in. Hop on Discord while you play.
 
@@ -46,15 +46,27 @@ The game is not signed with a paid certificate, so SmartScreen warns about it. C
 </details>
 
 <details>
-<summary><b>Hosting says it needs Node.js</b></summary>
+<summary><b>The first Host a game takes a minute</b></summary>
 
-Only the host needs it. Install the LTS version from [nodejs.org](https://nodejs.org) and click **Host a game** again. Everything else installs itself.
+The first time you host, the game downloads its server parts once (about 100 MB: Node.js and a Cloudflare tunnel, from their official sites). Nothing is installed in Windows and no admin rights are needed. After that, hosting starts right away.
 </details>
 
 <details>
 <summary><b>My friend can't find my room</b></summary>
 
 Wait until the room code appears on your screen before sharing it, and keep the game open while playing. The code is valid only while the host's game is running.
+</details>
+
+<details>
+<summary><b>What does the game send?</b></summary>
+
+Your nickname, the game version and whether hosting worked go to the game's maker, to see who is playing and that updates and hosting work. Nothing else. Turn it off in **Settings → Game → Send play stats**.
+</details>
+
+<details>
+<summary><b>Older zip version?</b></summary>
+
+If you already play from the zip, keep it: it updates itself. The zip is still on the [releases page](https://github.com/jerboaparazito/WhoTheF-download/releases/latest).
 </details>
 
 <details>
@@ -70,7 +82,6 @@ Joining a room only connects you to the game server. Your IP address is not show
 | **OS** | Windows 10 / 11, 64-bit |
 | **Disk** | ~500 MB |
 | **Network** | Internet connection |
-| **Hosting** | [Node.js](https://nodejs.org) LTS (host only) |
 
 ---
 
