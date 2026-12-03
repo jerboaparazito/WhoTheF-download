@@ -23,8 +23,10 @@ You sit at a table in a smoky New York library bar. Every player secretly picks 
 - **Lives and rankings.** Lose hearts for wrong guesses and climb the leaderboard.
 - **Notepad.** Keep track of what you already know about yourself.
 - **Online in one click.** Host a game, share a 6-letter code, done. No IP addresses, no port forwarding.
+- **Practice with bots.** No friends online? Play alone against bots that really ask, answer and guess, with tips that teach you the game.
 - **Find a game.** Join public rooms if your friends are asleep, or watch a match that's already going.
-- **Your rules.** The host picks the hearts, the time to choose, and whether the game deals the people for you.
+- **Your rules.** The host picks the hearts, the time to choose, and whether the game deals the people for you: from everyone, ex-Yu only, music, sport, film, science, history or art.
+- **Ask in text or on Discord.** Pick a question from the list or type it; public rooms filter swearing.
 - **Srpski.** Settings → Game → Language.
 
 ## Quick start
