@@ -23,7 +23,9 @@ You sit at a table in a smoky New York library bar. Every player secretly picks 
 - **Lives and rankings.** Lose hearts for wrong guesses and climb the leaderboard.
 - **Notepad.** Keep track of what you already know about yourself.
 - **Online in one click.** Host a game, share a 6-letter code, done. No IP addresses, no port forwarding.
-- **Find a game.** Join public rooms if your friends are asleep.
+- **Find a game.** Join public rooms if your friends are asleep, or watch a match that's already going.
+- **Your rules.** The host picks the hearts, the time to choose, and whether the game deals the people for you.
+- **Srpski.** Settings → Game → Language.
 
 ## Quick start
 
@@ -35,7 +37,7 @@ You sit at a table in a smoky New York library bar. Every player secretly picks 
 
 > **Updates install themselves.** The game downloads new versions quietly in the background and installs them when you close it.
 
-> Voice chat is not built in. Hop on Discord while you play.
+> Voice chat is not built in. Hop on Discord while you play (the host can put the Discord link in the room for everyone), or use the text chat (Enter).
 
 ## FAQ
 
@@ -60,7 +62,7 @@ Wait until the room code appears on your screen before sharing it, and keep the 
 <details>
 <summary><b>What does the game send?</b></summary>
 
-Your nickname, the game version and whether hosting worked go to the game's maker, to see who is playing and that updates and hosting work. Nothing else. Turn it off in **Settings → Game → Send play stats**.
+Your nickname, the game version, whether hosting worked and short error reports (when something breaks) go to the game's maker, to see who is playing and that updates and hosting work. Nothing else. Turn it off in **Settings → Game → Send play stats**.
 </details>
 
 <details>
@@ -72,7 +74,7 @@ If you already play from the zip, keep it: it updates itself. The zip is still o
 <details>
 <summary><b>Is it safe?</b></summary>
 
-Joining a room only connects you to the game server. Your IP address is not shown to other players: connections go through a Cloudflare tunnel.
+Joining a room only connects you to the game server. Your IP address is not shown to other players: connections go through a Cloudflare tunnel. Updates are signed: the game installs only versions signed by its maker.
 </details>
 
 ## Requirements
