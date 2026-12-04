@@ -37,7 +37,7 @@ You sit at a table in a smoky New York library bar. Every player secretly picks 
 4. Everyone else types the code and clicks **Join**.
 5. Pick your characters and the host clicks **Start**.
 
-> **Updates install themselves.** The game downloads new versions quietly in the background and installs them when you close it.
+> **Updates install themselves.** The game downloads new versions quietly in the background and installs them when you close it. When a new version is in, Windows shows a notification; click it to play (turn it off in **Settings → Game → Update popups**).
 
 > Voice chat is not built in. Hop on Discord while you play (the host can put the Discord link in the room for everyone), or use the text chat (Enter).
 
@@ -64,7 +64,7 @@ Wait until the room code appears on your screen before sharing it, and keep the 
 <details>
 <summary><b>What does the game send?</b></summary>
 
-Your nickname, the game version, whether hosting worked and short error reports (when something breaks) go to the game's maker, to see who is playing and that updates and hosting work. Nothing else. Turn it off in **Settings → Game → Send play stats**.
+Your nickname, the game version (also the background updater's, once a day), whether hosting and updating worked and short error reports (when something breaks) go to the game's maker, to see who is playing and that updates and hosting work. Nothing else. Turn it off in **Settings → Game → Send play stats**.
 </details>
 
 <details>
